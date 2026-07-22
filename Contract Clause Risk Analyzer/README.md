@@ -12,8 +12,8 @@ Upload a contract, get per-clause risk scores, and download an annotated PDF rep
 ## Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USER/contract_analyzer
-cd contract_analyzer
+git clone https://github.com/haiderasad2000-source/Contract-Clause-Risk-Analyzer-
+cd Contract-Clause-Risk-Analyzer-
 ./run.sh
 ```
 
