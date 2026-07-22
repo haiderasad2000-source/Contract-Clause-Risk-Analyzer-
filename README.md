@@ -100,7 +100,7 @@
 ### 1. Clone the repository
 ```bash
 git clone https://github.com/haiderasad2000-source/haiderasad2000-source/Contract-Clause-Risk-Analyzer-.git
-cd haiderasad2000-source/Contract-Clause-Risk-Analyzer-
+cd Contract-Clause-Risk-Analyzer-
 ```
 
 ### 2. Set up environment variables
